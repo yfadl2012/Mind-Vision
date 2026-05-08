@@ -1,0 +1,23 @@
+google.generativeai
+speech_recognition
+datetime
+time
+threading
+subprocess
+sys
+os
+io
+PIL
+Image
+json
+random
+smtplib
+MIMEText
+from email.mime.multipart import MIMEMultipart
+FPDF
+base64
+av
+webrtc_streamer
+WebRtcMode
+pandas
+Network
